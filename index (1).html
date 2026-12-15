@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RIFTBOUND — um MOBA de fantasia em desenvolvimento. Conheça o universo, os campeões e as novidades.">
+  <title>RIFTBOUND — Site Oficial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--gold:#d8b66a;--gold2:#f1d99b;--bg:#090b12;--panel:#111622;--muted:#aab1c0;--line:rgba(216,182,106,.22)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f5f2eb;font-family:Inter,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.topbar{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:18px 7%;background:rgba(8,10,16,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .brand{font-family:Cinzel,serif;font-weight:800;letter-spacing:4px;color:var(--gold2);font-size:22px}.nav{display:flex;gap:26px;color:#d8d9df;font-size:13px}.nav a:hover{color:var(--gold2)}
+    .hero{min-height:690px;display:grid;place-items:center;text-align:center;padding:100px 20px;background:linear-gradient(180deg,rgba(5,7,12,.35),#090b12 96%),radial-gradient(ellipse at 50% 28%,#35405a 0%,#151c2b 34%,#090b12 72%)}
+    .eyebrow{color:var(--gold);letter-spacing:5px;text-transform:uppercase;font-size:11px;font-weight:700}.hero h1{font-family:Cinzel,serif;font-size:clamp(48px,9vw,104px);letter-spacing:8px;margin:20px 0 12px;text-shadow:0 8px 35px #000}.hero p{max-width:650px;color:#c5c9d2;line-height:1.8;margin:0 auto 30px}
+    .btn{display:inline-block;padding:14px 25px;border:1px solid var(--gold);color:var(--gold2);font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;transition:.2s}.btn:hover{background:var(--gold);color:#111}
+    section{padding:90px 8%;max-width:1400px;margin:auto}.section-head{text-align:center;margin-bottom:42px}.section-head h2{font:700 clamp(28px,4vw,42px) Cinzel,serif;color:var(--gold2);margin:12px 0}.section-head p{color:var(--muted);line-height:1.7}
+    .intro{max-width:850px;margin:auto;text-align:center;color:#c5c9d2;line-height:1.9}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:linear-gradient(145deg,#182131,#0e131e);border:1px solid var(--line);padding:26px;min-height:245px;position:relative;overflow:hidden}.card:after{content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(216,182,106,.12);border-radius:50%;right:-70px;bottom:-90px}.role{font-size:10px;letter-spacing:3px;color:var(--gold);text-transform:uppercase}.card h3{font:700 25px Cinzel,serif;margin:16px 0 8px}.card p{color:var(--muted);line-height:1.7;font-size:14px}.world{background:linear-gradient(135deg,#131a28,#0b0e16);border-block:1px solid var(--line);max-width:none}.world-inner{max-width:1100px;margin:auto;text-align:center}.news{max-width:760px;margin:auto;background:var(--panel);border:1px solid var(--line);padding:30px}.news h3{font:600 22px Cinzel,serif;color:var(--gold2)}.news p{color:var(--muted);line-height:1.7}
+    footer{border-top:1px solid var(--line);padding:30px 7%;text-align:center;color:#7f8796;font-size:12px;letter-spacing:1px}
+    @media(max-width:760px){.topbar{flex-direction:column;gap:15px}.nav{gap:14px;flex-wrap:wrap;justify-content:center;font-size:11px}.hero{min-height:560px}.cards{grid-template-columns:1fr}section{padding:65px 6%}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio">RIFTBOUND</a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#universo">UNIVERSO</a><a href="#campeoes">CAMPEÕES</a><a href="#noticias">NOTÍCIAS</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div>
+        <div class="eyebrow">Um novo mundo está despertando</div>
+        <h1>RIFTBOUND</h1>
+        <p>Quando antigas forças despertam, cada batalha pode mudar o destino do mundo. Reúna sua equipe, escolha seu campeão e prepare-se para atravessar a ruptura.</p>
+        <a class="btn" href="#universo">Explore o universo</a>
+      </div>
+    </section>
+
+    <section id="universo">
+      <div class="section-head"><div class="eyebrow">Além da ruptura</div><h2>Um universo em construção</h2></div>
+      <p class="intro">RIFTBOUND é um MOBA de fantasia e aventura em desenvolvimento, com campeões únicos, poderes elementais e confrontos estratégicos. Este é apenas o começo de uma jornada por territórios misteriosos, alianças e forças ancestrais.</p>
+    </section>
+
+    <section id="campeoes">
+      <div class="section-head"><div class="eyebrow">Escolha seu destino</div><h2>Conheça os campeões</h2><p>Heróis com histórias, estilos e poderes próprios.</p></div>
+      <div class="cards">
+        <article class="card"><div class="role">Controlador · Água</div><h3>Thiago</h3><p>Manipula ondas e correntes para controlar o campo de batalha e abrir oportunidades para sua equipe.</p></article>
+        <article class="card"><div class="role">Tanque · Terra</div><h3>Boran</h3><p>Um guardião colossal de pedra que protege seus aliados com a força das montanhas.</p></article>
+        <article class="card"><div class="role">Combatente · Quatro elementos</div><h3>Zenith</h3><p>Equilibra fogo, água, terra e ar com seu Anel Prismático, adaptando-se a cada confronto.</p></article>
+      </div>
+    </section>
+
+    <section class="world" id="mundo">
+      <div class="world-inner">
+        <div class="eyebrow">O mundo de RIFTBOUND</div>
+        <h2 style="font:700 clamp(28px,4vw,42px) Cinzel,serif;color:var(--gold2)">Um mundo à beira da ruptura</h2>
+        <p class="intro">Terras antigas guardam segredos que ainda não foram revelados. Novas regiões, personagens e histórias serão apresentados conforme o universo de RIFTBOUND cresce.</p>
+      </div>
+    </section>
+
+    <section id="noticias">
+      <div class="section-head"><div class="eyebrow">Diário de desenvolvimento</div><h2>Notícias</h2></div>
+      <article class="news"><div class="role">Primeiro anúncio</div><h3>O início de uma nova lenda</h3><p>RIFTBOUND está em fase inicial de desenvolvimento. Acompanhe esta página para descobrir novidades sobre o universo, os campeões e a criação do jogo.</p></article>
+    </section>
+  </main>
+
+  <footer>RIFTBOUND © 2026 · PROJETO INDEPENDENTE EM DESENVOLVIMENTO</footer>
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', event => {
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) { event.preventDefault(); target.scrollIntoView({behavior:'smooth'}); }
+      });
+    });
+  </script>
+</body>
+</html>
